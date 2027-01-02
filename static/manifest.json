@@ -1,0 +1,24 @@
+{
+  "name": "XAU/USD Quant Trading Terminal",
+  "short_name": "XAU Quant",
+  "description": "Smart Money Asya Likidite & Quant Sinyal Terminali",
+  "start_url": "../",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "favicon.svg?v=2",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "img/xau_logo.png?v=2",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
